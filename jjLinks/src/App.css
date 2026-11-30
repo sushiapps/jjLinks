@@ -28,14 +28,14 @@ body {
 
 .banner {
   position: relative;
-  height: 150px;
+  height: 300px;
   margin-bottom: 22px;
   overflow: hidden;
   border-radius: 12px;
   background: #252b30;
 }
 
-.banner-image {
+.image {
   display: block;
   width: 100%;
   height: 100%;

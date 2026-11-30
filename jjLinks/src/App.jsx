@@ -46,18 +46,14 @@ function App() {
     <div className="page">
 
       {/* Banner */}
-      <header className="banner">
+
         <img
           src="/images/banner.png"
           alt=""
-          className="banner-image"
+          className="image"
         />
 
-        <div className="banner-overlay">
-          <h1>JJ Madrigal</h1>
-          <p>a new world of magic</p>
-        </div>
-      </header>
+   
 
       {/* Link List */}
       <main className="link-list">
